@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "mymap",
+  "version": "${version}",
+  "name": "MyMap",
+  "description": "Lightweight minimap prototype for Minecraft 1.21.11 Fabric.",
+  "authors": ["MyMap Team"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "ru.mymap.client.MyMapClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
